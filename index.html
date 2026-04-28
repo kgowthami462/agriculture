@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AgriAid – AI Farm Advisor</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+<header>
+  <img src="C:\Users\gowthami k\OneDrive\AgriAid\assets\logo.png" class="logo" alt="AgriAid Logo">
+  <h1>AgriAid – AI Farm Advisor</h1>
+</header>
+
+<nav>
+  <button onclick="showTab('crop')">Crop Doctor</button>
+  <button onclick="showTab('satellite')">Satellite Advisor</button>
+  <button onclick="showTab('voice')">Voice Assistant</button>
+  <button onclick="showTab('mandi')">Mandi Optimizer</button>
+  <button onclick="showTab('pest')">Pest Map</button>
+</nav>
+
+<main>
+
+  <!-- Crop Doctor -->
+  <section id="crop" class="tab active">
+    <h2>Crop Doctor</h2>
+    <input type="file" id="crop-upload" accept="image/*">
+    <img id="crop-preview" class="preview">
+    <div id="crop-result"></div>
+  </section>
+
+  <!-- Satellite -->
+  <section id="satellite" class="tab">
+   <div id="satelliteMap"></div>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<style>
+#satelliteMap {
+    height: 5000px;
+    width: 100%;
+}
+</style>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="satellite.js"></script>
+  </section>
+
+  <!-- Voice -->
+  <section id="voice" class="tab">
+    <h2>Voice Assistant</h2>
+    <button onclick="startListening()">Start Speaking</button>
+    <p id="output">Say something...</p>
+  </section>
+
+  <!-- Mandi -->
+  <section id="mandi" class="tab">
+    <h2>Mandi Optimizer</h2>
+    <select id="crop-select">
+      <option value="wheat">Wheat</option>
+      <option value="rice">Rice</option>
+      <option value="maize">Maize</option>
+      <option value="soybean">Soybean</option>
+      <option value="potato">Potato</option>
+    </select>
+    <div id="mandi-result"></div>
+  </section>
+
+  <!-- Pest -->
+  <section id="pest" class="tab">
+   <div id="map"></div>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<style>
+#map {
+    height: 1000px;
+    width: 100%;
+}
+</style>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+  </section>
+
+</main>
+
+<!-- JS at bottom (better loading) -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
